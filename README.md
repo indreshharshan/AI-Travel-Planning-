@@ -1,106 +1,139 @@
-# 🧭 GypsyCompass — AI-Powered Travel Recommendation System
+<div align="center">
 
-> **"You have the money, we have the map."**
-> An intelligent travel destination recommender built with Django REST Framework + React.js
+<img src="assets/banner.svg" alt="Gypsy Compass" width="100%">
 
----
+<br>
 
-## 🚀 Quick Start
+[![Live](https://img.shields.io/badge/LIVE-gypsycompass.vercel.app-0B1F3A?style=for-the-badge&labelColor=C8A24A)](https://gypsycompass.vercel.app/)
+[![React](https://img.shields.io/badge/BUILT%20WITH-REACT-0B1F3A?style=for-the-badge&labelColor=C8A24A&logo=react&logoColor=white)](https://react.dev/)
+[![Vercel](https://img.shields.io/badge/HOSTED%20ON-VERCEL-0B1F3A?style=for-the-badge&labelColor=C8A24A&logo=vercel&logoColor=white)](https://vercel.com/)
+[![License](https://img.shields.io/badge/LICENSE-MIT-0B1F3A?style=for-the-badge&labelColor=C8A24A)](#-west--license--contact)
 
-### 1. Setup Backend (Django)
+<a href="https://gypsycompass.vercel.app/"><b>Explore the Live Site →</b></a>
+
+<br><br>
+
+<a href="#-north--about"><b>N · About</b></a> &nbsp;&nbsp;◆&nbsp;&nbsp;
+<a href="#-east--features"><b>E · Features</b></a> &nbsp;&nbsp;◆&nbsp;&nbsp;
+<a href="#-south--setup"><b>S · Setup</b></a> &nbsp;&nbsp;◆&nbsp;&nbsp;
+<a href="#-west--license--contact"><b>W · Contact</b></a>
+
+</div>
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## ◆ North · About
+
+**Gypsy Compass** is a fast, responsive web application designed with a focus on simplicity, clarity and a smooth user experience. It is built with React and deployed on Vercel, so every update goes live globally within seconds.
+
+| | |
+|---|---|
+| **Status** | Live & actively maintained |
+| **Type** | Single Page Application |
+| **Live URL** | [gypsycompass.vercel.app](https://gypsycompass.vercel.app/) |
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## ◆ East · Features
+
+- **Responsive by design** — works smoothly on mobile, tablet and desktop.
+- **Fast loading** — lightweight build optimized for production.
+- **Clean interface** — minimal layout with a clear visual hierarchy.
+- **Component-based** — reusable React components that are easy to extend.
+- **Auto deployment** — every push to `main` triggers a new Vercel build.
+
+### Tech Stack
+
+<img src="assets/marquee.svg" width="100%" alt="React, JavaScript, HTML5, CSS3, Node.js, npm, Git, GitHub, Vercel">
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## ◆ South · Setup
+
+Run the project on your own machine in four steps.
+
+**Requirements:** Node.js `v16+` and npm.
+
 ```bash
-python -m venv .venv
-.venv\Scripts\activate
-pip install -r requirements.txt
-python manage.py migrate
-python manage.py runserver
-```
+# 1. Clone the repository
+git clone https://github.com/your-username/your-repo-name.git
 
-### 2. Setup Frontend (React)
-```bash
-cd frontend
+# 2. Enter the project directory
+cd your-repo-name
+
+# 3. Install dependencies
 npm install
+
+# 4. Start the development server
 npm start
 ```
 
-Visit: **http://localhost:3000** 🌐
+The app will open at **http://localhost:3000**.
 
----
+<details>
+<summary><b>Available scripts</b></summary>
 
-## 🔑 Configuration (.env)
+<br>
 
-1. **Gemini API Key**: Get one from [Google AI Studio](https://aistudio.google.com/app/apikey)
-2. **Secret Key**: Generate a long random string for Django security.
-3. **Database URL**: For production (Supabase).
+| Command | What it does |
+|---|---|
+| `npm start` | Starts the development server |
+| `npm run build` | Creates an optimized production build |
+| `npm test` | Runs the test suite |
 
----
+</details>
 
-## 🏗️ Project Structure
+<details>
+<summary><b>Project structure</b></summary>
 
+<br>
+
+```text
+gypsycompass/
+├── public/            Static assets
+├── src/
+│   ├── components/    Reusable UI components
+│   ├── pages/         Application pages
+│   ├── assets/        Images, icons, fonts
+│   ├── App.js         Root component
+│   └── index.js       Entry point
+└── package.json
 ```
-GypsyCompass/
-├── .env                          # 🔑 Environment variables
-├── manage.py                     # Django management
-├── gypsycompass_backend/
-│   ├── settings.py               # Django settings
-│   └── urls.py                   # Main URL routing
-├── recommendations/
-│   ├── ai_service.py             # 🤖 Gemini AI integration
-│   ├── models.py                 # Database models
-│   ├── views.py                  # API endpoints
-│   └── urls.py                   # API URL routing
-└── frontend/src/
-    ├── App.js                    # React Router setup
-    ├── api.js                    # API service module
-    ├── index.css                 # Complete design system
-```
 
----
+</details>
 
-## 📋 Features
+<details>
+<summary><b>Deploy your own copy</b></summary>
 
-### 🏠 Home Page
-- Beautiful hero section with landscape photography
-- How-it-works section
-- Destination preview cards
-- Contact section with form
+<br>
 
-### 🗺️ Trip Planner (9 Steps)
-1. **Your Name** — Personalized experience
-2. **Budget + Currency** — Multi-currency support
-3. **Solo or Group** — Experience tailoring
-4. **Travel Scope** — Domestic or International
-5. **Number of Days** — Duration planning
-6. **Food & Accommodation** — Preferences
-7. **Departure Location** — AI-powered autocomplete
-8. **Travel Medium** — Transport selection
-9. **Destination Style** — 20+ thematic categories
+1. Push the project to your GitHub account.
+2. Import the repository on [Vercel](https://vercel.com/).
+3. Click **Deploy**. React is detected automatically.
 
-### 🎯 Results Page
-- AI-driven destination suggestions
-- Categorization based on budget
-- Detailed summaries for each choice
+</details>
 
-### 📍 Destination Details
-- Tourist spots and entry fees
-- Local food recommendations
-- Transportation costs and options
-- Complete travel tips and emergency info
+<img src="assets/divider.svg" width="100%" alt="">
 
----
+## ◆ Roadmap
 
-## 🛠️ Tech Stack
+- [x] Initial release
+- [x] Deployment on Vercel
+- [ ] Add more features
+- [ ] Performance improvements
+- [ ] Add unit tests
 
-| Layer | Technology |
-|-------|-----------|
-| Backend | Python 3.12 + Django 5 + Django REST Framework |
-| AI | Google Gemini 1.5 Flash |
-| Frontend | React 18 + JavaScript |
-| Database | PostgreSQL (Supabase) |
-| Hosting | Render (Backend) + Vercel (Frontend) |
+Have an idea? [Open an issue](../../issues) and let's talk.
 
----
+<img src="assets/divider.svg" width="100%" alt="">
 
-## 🤝 Contributing
+## ◆ West · License & Contact
 
-Made with ❤️ for explorers who have money but need direction!
+Released under the **MIT License**. See [`LICENSE`](LICENSE) for details.
+
+**Your Name**
+[GitHub](https://github.com/your-username) · [LinkedIn](https://linkedin.com/in/your-linkedin) · [Email](mailto:your.email@example.com)
+
+<br>
+
+<img src="assets/footer.svg" width="100%" alt="Thanks for visiting">
