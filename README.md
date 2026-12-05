@@ -1,12 +1,10 @@
 # 🌍 Gypsy Compass
-
 ### Discover Places. Plan Journeys. Create Memories.
+<img width="1342" height="611" alt="image" src="https://github.com/user-attachments/assets/1231a860-c5f1-4a15-a7b4-3fe858ce7e35" />
 
 Gypsy Compass is a travel-focused web application designed to help users explore destinations, discover new places, and plan their travel experiences through a simple and user-friendly platform.
 
 The project focuses on providing a convenient digital space for travel discovery, combining an intuitive interface with useful travel-related functionality to make exploring the world easier and more enjoyable.
-
-\<p align="center">   \<a href="[https://gypsycompass.vercel.app/](https://gypsycompass.vercel.app/)">     \<strong>🌐 Visit Live Website\</strong>   \</a> \</p>
 
 ---
 
@@ -32,9 +30,6 @@ The project uses modern web development technologies to build and deploy the app
 
 \<!-- Replace with the exact technologies used in your implementation -->
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,js,html,css,tailwind,nodejs,express,mongodb,git,github,vercel](https://skillicons.dev/icons?i=react,js,html,css,tailwind,nodejs,express,mongodb,git,github,vercel)" />
-\</p>
 
 ## 🖥️ Application Preview
 
@@ -42,9 +37,6 @@ Explore the application:
 
 **Live Website:** [https://gypsycompass.vercel.app/](https://gypsycompass.vercel.app/)
 
-\<!-- Add actual project screenshots here -->
-
-\<!-- \<p align="center">   \<img src="screenshots/homepage.png" width="85%" alt="Gypsy Compass Homepage"/> \</p> -->
 
 ## ⚙️ Installation and Setup
 
