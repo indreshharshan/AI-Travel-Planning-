@@ -111,24 +111,12 @@ gypsy-compass/
 - Build a responsive and scalable web application.
 - Apply modern web development practices to a real-world application.
 
-## 🔮 Future Enhancements
+👨‍💻 Developer
 
-- Personalized destination recommendations.
-- Advanced destination search and filtering.
-- Travel itinerary management.
-- Interactive maps and location-based discovery.
-- User reviews and travel experiences.
-- Additional travel planning capabilities.
+Indresh Harshan J.P.
 
-## 🚀 Live Deployment
+GitHub: https://github.com/indreshharshan
 
-The application is deployed using Vercel.
+LinkedIn: https://www.linkedin.com/in/indreshharshan
 
-**Live URL:** [https://gypsycompass.vercel.app/](https://gypsycompass.vercel.app/)
-
----
-
-\<p align="center">
-&#x20; \<strong>Gypsy Compass\</strong>\<br/>
-&#x20; Explore More. Travel Further. Discover Better.
-\</p>
+Developed with ❤️ by Indresh Harshan
